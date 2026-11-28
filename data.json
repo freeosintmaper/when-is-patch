@@ -11,7 +11,7 @@
   "versions": {
     "Public": "6997",
     "Staging": "3370",
-    "Experimental": "7525"
+    "Experimental": "7526"
   },
   "signals": [
     {
@@ -31,13 +31,13 @@
     {
       "key": "experimental",
       "label": "Experimental",
-      "value": "v7525",
-      "note": "7 смен за 7 дн. — справочный показатель",
+      "value": "v7526",
+      "note": "8 смен за 7 дн. — справочный показатель",
       "status": "calm"
     }
   ],
   "waitingSignals": 0,
-  "historySize": 100,
-  "updatedAt": "2026-11-28T10:59:30.497Z",
-  "sourcesCheckedAt": "2026-11-28T10:59:30.497Z"
+  "historySize": 101,
+  "updatedAt": "2026-11-28T18:41:24.563Z",
+  "sourcesCheckedAt": "2026-11-28T18:41:24.563Z"
 }
