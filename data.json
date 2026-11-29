@@ -6,12 +6,12 @@
     "version": "7.42a",
     "timestamp": "2026-11-24T08:00:00.000Z"
   },
-  "daysSince": 4,
+  "daysSince": 5,
   "medianPause": 27,
   "versions": {
     "Public": "6997",
     "Staging": "3370",
-    "Experimental": "7529"
+    "Experimental": "7530"
   },
   "signals": [
     {
@@ -24,20 +24,20 @@
     {
       "key": "pause",
       "label": "Пауза после патча",
-      "value": "4 дн.",
+      "value": "5 дн.",
       "note": "Медианный интервал — 27 дн.",
       "status": "calm"
     },
     {
       "key": "experimental",
       "label": "Experimental",
-      "value": "v7529",
-      "note": "9 смен за 7 дн. — справочный показатель",
+      "value": "v7530",
+      "note": "10 смен за 7 дн. — справочный показатель",
       "status": "calm"
     }
   ],
   "waitingSignals": 0,
-  "historySize": 102,
-  "updatedAt": "2026-11-29T07:14:50.085Z",
-  "sourcesCheckedAt": "2026-11-29T07:14:50.085Z"
+  "historySize": 103,
+  "updatedAt": "2026-11-29T16:15:47.555Z",
+  "sourcesCheckedAt": "2026-11-29T16:15:47.555Z"
 }
