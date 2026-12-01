@@ -9,17 +9,17 @@
   "daysSince": 6,
   "medianPause": 27,
   "versions": {
-    "Public": "6998",
-    "Staging": "3370",
+    "Public": "6999",
+    "Staging": "3383",
     "Experimental": "7531"
   },
   "signals": [
     {
       "key": "staging",
       "label": "Staging",
-      "value": "v3370",
-      "note": "Без изменений 12 дн.",
-      "status": "calm"
+      "value": "v3383",
+      "note": "Менялся меньше часа назад",
+      "status": "wait"
     },
     {
       "key": "pause",
@@ -32,12 +32,12 @@
       "key": "experimental",
       "label": "Experimental",
       "value": "v7531",
-      "note": "11 смен за 7 дн. — справочный показатель",
+      "note": "10 смен за 7 дн. — справочный показатель",
       "status": "calm"
     }
   ],
-  "waitingSignals": 0,
-  "historySize": 105,
-  "updatedAt": "2026-11-30T14:40:04.983Z",
-  "sourcesCheckedAt": "2026-11-30T14:40:04.983Z"
+  "waitingSignals": 1,
+  "historySize": 107,
+  "updatedAt": "2026-12-01T05:01:49.843Z",
+  "sourcesCheckedAt": "2026-12-01T05:01:49.843Z"
 }
