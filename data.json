@@ -9,16 +9,16 @@
   "daysSince": 10,
   "medianPause": 27,
   "versions": {
-    "Public": "7007",
-    "Staging": "3395",
+    "Public": "7009",
+    "Staging": "3399",
     "Experimental": "7531"
   },
   "signals": [
     {
       "key": "staging",
       "label": "Staging",
-      "value": "v3395",
-      "note": "Менялся 9 ч. назад",
+      "value": "v3399",
+      "note": "Менялся меньше часа назад",
       "status": "wait"
     },
     {
@@ -37,7 +37,7 @@
     }
   ],
   "waitingSignals": 1,
-  "historySize": 112,
-  "updatedAt": "2026-12-04T18:59:51.109Z",
-  "sourcesCheckedAt": "2026-12-04T18:59:51.109Z"
+  "historySize": 114,
+  "updatedAt": "2026-12-05T01:35:13.282Z",
+  "sourcesCheckedAt": "2026-12-05T01:35:13.282Z"
 }
