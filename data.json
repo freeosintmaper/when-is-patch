@@ -18,7 +18,7 @@
       "key": "staging",
       "label": "Staging",
       "value": "v3399",
-      "note": "Менялся 8 ч. назад",
+      "note": "Менялся 17 ч. назад",
       "status": "wait"
     },
     {
@@ -32,12 +32,12 @@
       "key": "experimental",
       "label": "Experimental",
       "value": "v7531",
-      "note": "5 смен за 7 дн. — справочный показатель",
+      "note": "4 смен за 7 дн. — справочный показатель",
       "status": "calm"
     }
   ],
   "waitingSignals": 1,
   "historySize": 115,
-  "updatedAt": "2026-12-05T09:45:23.043Z",
-  "sourcesCheckedAt": "2026-12-05T09:45:23.043Z"
+  "updatedAt": "2026-12-05T18:29:27.267Z",
+  "sourcesCheckedAt": "2026-12-05T18:29:27.267Z"
 }
