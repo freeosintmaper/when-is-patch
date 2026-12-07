@@ -9,7 +9,7 @@
   "daysSince": 12,
   "medianPause": 27,
   "versions": {
-    "Public": "7010",
+    "Public": "7011",
     "Staging": "3399",
     "Experimental": "7531"
   },
@@ -32,12 +32,12 @@
       "key": "experimental",
       "label": "Experimental",
       "value": "v7531",
-      "note": "1 смен за 7 дн. — справочный показатель",
+      "note": "0 смен за 7 дн. — справочный показатель",
       "status": "calm"
     }
   ],
   "waitingSignals": 1,
-  "historySize": 115,
-  "updatedAt": "2026-12-06T22:55:35.687Z",
-  "sourcesCheckedAt": "2026-12-06T22:55:35.687Z"
+  "historySize": 116,
+  "updatedAt": "2026-12-07T03:52:47.291Z",
+  "sourcesCheckedAt": "2026-12-07T03:52:47.291Z"
 }
