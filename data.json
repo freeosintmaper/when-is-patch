@@ -6,10 +6,10 @@
     "version": "7.42a",
     "timestamp": "2026-11-24T08:00:00.000Z"
   },
-  "daysSince": 16,
+  "daysSince": 17,
   "medianPause": 27,
   "versions": {
-    "Public": "7023",
+    "Public": "7026",
     "Staging": "3414",
     "Experimental": "7531"
   },
@@ -18,13 +18,13 @@
       "key": "staging",
       "label": "Staging",
       "value": "v3414",
-      "note": "Менялся 15 ч. назад",
+      "note": "6 смен за неделю — повышенная активность",
       "status": "wait"
     },
     {
       "key": "pause",
       "label": "Пауза после патча",
-      "value": "16 дн.",
+      "value": "17 дн.",
       "note": "Медианный интервал — 27 дн.",
       "status": "calm"
     },
@@ -37,7 +37,7 @@
     }
   ],
   "waitingSignals": 1,
-  "historySize": 124,
-  "updatedAt": "2026-12-10T18:54:10.347Z",
-  "sourcesCheckedAt": "2026-12-10T18:54:10.347Z"
+  "historySize": 125,
+  "updatedAt": "2026-12-11T09:29:17.376Z",
+  "sourcesCheckedAt": "2026-12-11T09:29:17.376Z"
 }
