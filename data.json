@@ -9,7 +9,7 @@
   "daysSince": 17,
   "medianPause": 27,
   "versions": {
-    "Public": "7026",
+    "Public": "7029",
     "Staging": "3414",
     "Experimental": "7531"
   },
@@ -18,7 +18,7 @@
       "key": "staging",
       "label": "Staging",
       "value": "v3414",
-      "note": "6 смен за неделю — повышенная активность",
+      "note": "4 смен за неделю — повышенная активность",
       "status": "wait"
     },
     {
@@ -37,7 +37,7 @@
     }
   ],
   "waitingSignals": 1,
-  "historySize": 125,
-  "updatedAt": "2026-12-11T09:29:17.376Z",
-  "sourcesCheckedAt": "2026-12-11T09:29:17.376Z"
+  "historySize": 126,
+  "updatedAt": "2026-12-12T02:42:40.565Z",
+  "sourcesCheckedAt": "2026-12-12T02:42:40.565Z"
 }
