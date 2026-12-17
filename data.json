@@ -9,7 +9,7 @@
   "daysSince": 22,
   "medianPause": 27,
   "versions": {
-    "Public": "7035",
+    "Public": "7037",
     "Staging": "3414",
     "Experimental": "7531"
   },
@@ -37,7 +37,7 @@
     }
   ],
   "waitingSignals": 0,
-  "historySize": 130,
-  "updatedAt": "2026-12-16T22:11:56.684Z",
-  "sourcesCheckedAt": "2026-12-16T22:11:56.684Z"
+  "historySize": 131,
+  "updatedAt": "2026-12-17T02:20:00.776Z",
+  "sourcesCheckedAt": "2026-12-17T02:20:00.776Z"
 }
