@@ -6,7 +6,7 @@
     "version": "7.42a",
     "timestamp": "2026-11-24T08:00:00.000Z"
   },
-  "daysSince": 29,
+  "daysSince": 30,
   "medianPause": 27,
   "versions": {
     "Public": "7052",
@@ -24,7 +24,7 @@
     {
       "key": "pause",
       "label": "Пауза после патча",
-      "value": "29 дн.",
+      "value": "30 дн.",
       "note": "Дольше медианного интервала (27 дн.)",
       "status": "wait"
     },
@@ -38,6 +38,6 @@
   ],
   "waitingSignals": 1,
   "historySize": 142,
-  "updatedAt": "2026-12-24T07:58:28.650Z",
-  "sourcesCheckedAt": "2026-12-24T07:58:28.650Z"
+  "updatedAt": "2026-12-24T15:23:22.727Z",
+  "sourcesCheckedAt": "2026-12-24T15:23:22.727Z"
 }
