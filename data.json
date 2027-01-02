@@ -18,7 +18,7 @@
       "key": "staging",
       "label": "Staging",
       "value": "v3414",
-      "note": "Без изменений 23 дн.",
+      "note": "Без изменений 24 дн.",
       "status": "calm"
     },
     {
@@ -38,6 +38,6 @@
   ],
   "waitingSignals": 1,
   "historySize": 142,
-  "updatedAt": "2027-01-02T08:31:01.004Z",
-  "sourcesCheckedAt": "2027-01-02T08:31:01.004Z"
+  "updatedAt": "2027-01-02T15:49:15.039Z",
+  "sourcesCheckedAt": "2027-01-02T15:49:15.039Z"
 }
